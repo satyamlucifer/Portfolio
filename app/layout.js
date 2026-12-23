@@ -21,11 +21,11 @@ export const metadata = {
   metadataBase: new URL("https://portfolio-seven-pink-91.vercel.app"),
   title: "Satyam Kumar, Backend Engineer (Go, Fintech)",
   description:
-    "Backend engineer in Bangalore building IPO, payout and subscription systems in Go and Python.",
+    "Backend engineer in Bangalore building low-latency trading and financial systems in Go and Python.",
   openGraph: {
     title: "Satyam Kumar, Backend Engineer (Go, Fintech)",
     description:
-      "Backend engineer in Bangalore building IPO, payout and subscription systems in Go and Python.",
+      "Backend engineer in Bangalore building low-latency trading and financial systems in Go and Python.",
     url: "/",
     type: "profile",
     images: ["/profile.jpg"],

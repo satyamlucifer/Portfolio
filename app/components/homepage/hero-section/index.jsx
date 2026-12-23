@@ -27,11 +27,11 @@ function HeroSection() {
             <span className=" text-pink-500">{personalData.name}</span>
             {` — a `}
             <span className=" text-[#16f2b3]">Backend Engineer</span>
-            {` building fintech systems where a mistake costs someone money.`}
+            {` building low-latency trading and financial systems.`}
           </h1>
 
           <p className="mt-6 text-base text-gray-300 lg:text-lg">
-            Go and Python · IPO, bond, payout and subscription systems at a stockbroker · Bangalore
+            Go and Python · exchange integrations, safe order retries, payouts and reconciliation · Bangalore
           </p>
 
           <div className="my-10 flex items-center gap-5">
@@ -139,13 +139,13 @@ function HeroSection() {
               <div>
                 <span className="ml-4 lg:ml-8 mr-2 text-white">domain:</span>
                 <span className="text-gray-400">{`'`}</span>
-                <span className="text-amber-300">IPOs, bonds, payouts, subscriptions</span>
+                <span className="text-amber-300">Trading & financial systems</span>
                 <span className="text-gray-400">{`',`}</span>
               </div>
               <div>
                 <span className="ml-4 lg:ml-8 mr-2 text-white">focus:</span>
                 <span className="text-gray-400">{`'`}</span>
-                <span className="text-amber-300">safe retries, reconciliation, no duplicates</span>
+                <span className="text-amber-300">low latency, safe retries, reconciliation</span>
                 <span className="text-gray-400">{`',`}</span>
               </div>
 
