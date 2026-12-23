@@ -6,13 +6,13 @@ export const experiences = [
     location: "Bangalore",
     duration: "Jan 2026 - Present",
     highlights: [
-      "Reliability: traced recurring crashes across all pods of the live NSE and BSE price service to a data race and fixed it with a read-write lock and a test that failed 8 of 8 runs before the fix.",
-      "Order safety: made exchange orders safe to retry with idempotency keys, request fingerprints and one in-flight operation per application; a reconciler asks the exchange about uncertain calls instead of re-sending them.",
-      "Exchange integrations: built NSE and BSE bidding in Go for equity issues and NCDs (public bonds), with allotment tracking from both exchanges, and checked the live flow stayed unchanged by comparing API responses and exchange callbacks.",
-      "Subscriptions: built WealthSignals across the Go backend, Flutter app and partner web; a unique-event insert stops duplicate webhooks that reach several pods at once, and Temporal workflows expire old proposals.",
-      "Partner revenue: built the Django pipeline from file upload to payout records in PostgreSQL and MongoDB; event IDs, fingerprints and row locks make repeat uploads safe while still accepting corrections.",
-      "Baskets and analytics: integrated a second WealthCase provider, with a job that completes stuck rebalances, and built NIFTY 500 sector money flow on ClickHouse.",
-      "Applied AI: built a Gemini (Vertex AI) document summariser that uses the costlier model only on extracts and cross-checks financials with vendor data, and portfolio insights that reject any figure not in the source data.",
+      "Built NSE and BSE exchange integrations in Go for order placement, bidding and allotment tracking, rolled out alongside the live platform with no change to existing flows.",
+      "Designed retry-safe order processing with idempotency keys, request fingerprints and a reconciler that confirms uncertain orders with the exchange instead of resending them.",
+      "Fixed recurring crashes in the live NSE and BSE market price service by tracing them to a data race, and added a regression test that reproduced it.",
+      "Built the WealthSignals subscription product across the Go backend, Flutter app and partner web, with duplicate-proof webhook handling and Temporal workflows.",
+      "Built the partner revenue and payout pipeline in Django, PostgreSQL and MongoDB, safe against repeated and corrected file uploads.",
+      "Delivered AI features on Gemini (Vertex AI), including a document summariser and portfolio insights that validate every figure against source data.",
+      "Built NIFTY 500 sector money-flow analytics on ClickHouse, and integrated a second portfolio-basket provider.",
     ],
   },
   {
@@ -22,12 +22,12 @@ export const experiences = [
     location: "Delhi",
     duration: "Jun 2025 - Jan 2026",
     highlights: [
-      "Payouts: reworked withdrawable-amount rules and duplicate checks for 1,000+ transactions a day, and built the endpoint that reconciles bank settlement files, including partial payouts.",
-      "Notifications: built Kafka and FCM push delivery with 99.9% reliability across 10,000+ devices.",
-      "Mutual funds: built NAV history, chart and screener APIs over PostgreSQL tables of 2M to 20M+ records.",
-      "Sessions: rolled out Redis sessions across 3 services behind a feature flag, and built QR login over WebSockets.",
-      "Watchlists: added WebSockets, Redis caching and bulk updates, making the API 40% more responsive.",
-      "Stock baskets: launched Pockets, thematic baskets with partial exits and performance tracking.",
+      "Built bank settlement reconciliation for payouts, including partial payouts, and reworked withdrawal rules and duplicate checks for 1,000+ transactions a day.",
+      "Built push notification delivery on Kafka and FCM with 99.9% reliability across 10,000+ devices.",
+      "Built mutual fund NAV history, chart and screener APIs over PostgreSQL tables of 2M to 20M+ records.",
+      "Rolled out Redis-backed sessions across 3 services behind a feature flag, and built QR code login over WebSockets.",
+      "Made the watchlist API 40% more responsive with WebSockets, Redis caching and bulk updates.",
+      "Launched Pockets, thematic stock baskets with partial exits and performance tracking.",
     ],
   },
   {
@@ -37,9 +37,9 @@ export const experiences = [
     location: "Noida",
     duration: "Jul 2023 - Jun 2025",
     highlights: [
-      "APIs: built 30+ REST APIs in Django REST Framework and Go (Gin), cutting response times by 40%.",
-      "Purchase module: built vendors, purchase orders and GST bills, with async jobs on Celery and RabbitMQ, React and TypeScript screens and Zoho Books sync.",
-      "Access and mobile: built role-based permissions, and Kotlin Android screens for customer orders and deliveries.",
+      "Built 30+ REST APIs in Django REST Framework and Go (Gin), cutting response times by 40%.",
+      "Built the purchase module end to end: vendors, purchase orders and GST billing, with Celery and RabbitMQ background jobs, React and TypeScript screens, and Zoho Books sync.",
+      "Built role-based access control, and Kotlin Android screens for customer orders and deliveries.",
     ],
   },
   {
@@ -49,7 +49,7 @@ export const experiences = [
     location: "Gurgaon",
     duration: "Jan 2023 - Jul 2023",
     highlights: [
-      "Built React and TypeScript interfaces and a cross-sell feature recommending vehicles through GraphQL APIs.",
+      "Built React and TypeScript interfaces, and a cross-sell feature that recommends vehicles through GraphQL APIs.",
     ],
   },
 ]

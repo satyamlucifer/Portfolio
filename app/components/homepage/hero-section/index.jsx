@@ -31,7 +31,7 @@ function HeroSection() {
           </h1>
 
           <p className="mt-6 text-base text-gray-300 lg:text-lg">
-            Go and Python · exchange integrations, safe order retries, payouts and reconciliation · Bangalore
+            4 years building reliable backend systems in Go and Python for stockbroking and fintech. Based in Bangalore.
           </p>
 
           <div className="my-10 flex items-center gap-5">
@@ -143,9 +143,9 @@ function HeroSection() {
                 <span className="text-gray-400">{`',`}</span>
               </div>
               <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-white">focus:</span>
+                <span className="ml-4 lg:ml-8 mr-2 text-white">specialty:</span>
                 <span className="text-gray-400">{`'`}</span>
-                <span className="text-amber-300">low latency, safe retries, reconciliation</span>
+                <span className="text-amber-300">Low-latency, high-reliability backends</span>
                 <span className="text-gray-400">{`',`}</span>
               </div>
 

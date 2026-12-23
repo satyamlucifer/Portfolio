@@ -3,17 +3,6 @@ import Image from "next/image";
 import { BsPersonWorkspace } from "react-icons/bs";
 import GlowCard from "../../helper/glow-card";
 
-function Highlight({ text }) {
-  const split = text.indexOf(": ");
-  if (split === -1) return <li>{text}</li>;
-  return (
-    <li>
-      <span className="font-semibold text-white">{text.slice(0, split)}:</span>
-      {text.slice(split + 1)}
-    </li>
-  );
-}
-
 function Experience() {
   return (
     <div id="experience" className="relative z-50 border-t my-12 lg:my-24 border-[#25213b]">
@@ -62,7 +51,7 @@ function Experience() {
                   </p>
                   <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-300 marker:text-violet-500 sm:text-base">
                     {experience.highlights.map((text) => (
-                      <Highlight key={text} text={text} />
+                      <li key={text}>{text}</li>
                     ))}
                   </ul>
                 </div>

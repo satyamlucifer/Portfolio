@@ -3,7 +3,7 @@ export const personalData = {
   profile: '/profile.jpg',
   designation: "Backend Engineer",
   description:
-    "I'm a backend engineer with 4 years of experience in Go and Python, building trading and financial systems with low-latency requirements at a stockbroker. I focus on work where mistakes cost money: orders that are safe to retry, payouts and exchange reconciliation, and duplicate-proof webhooks. I also build LLM features that check their output against source data.",
+    "I'm a Backend Engineer with 4 years of experience building systems for stockbroking and fintech in Go and Python. At Wealthy, I work on exchange-connected trading systems where both speed and correctness matter: orders that can be retried safely, payouts that reconcile with bank and exchange records, and services that stay up under live market load. Before that, I built payouts, notifications and mutual fund APIs at Pocketful, and core commerce APIs at Unorg. I also build AI features that check their own output against source data.",
   email: 'satyamrajarya@gmail.com',
   address: 'Bangalore, India',
   github: 'https://github.com/satyamlucifer',
