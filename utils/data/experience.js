@@ -1,26 +1,57 @@
 export const experiences = [
   {
     id: 1,
-    title: 'Backend Engineer',
+    title: "Backend Engineer",
     company: "Wealthy",
-    duration: "(Jan 2026 - Present)"
+    location: "Bangalore",
+    duration: "Jan 2026 - Present",
+    highlights: [
+      "IPO platform: built a new platform in Go and Flutter beside the live one, with NSE and BSE bidding, and confirmed the live flow was unchanged by comparing API responses and exchange callbacks against the main build.",
+      "Order safety: made IPO orders safe to retry with idempotency keys, request fingerprints and one in-flight operation per application; a reconciler asks the exchange about uncertain calls instead of re-sending them.",
+      "Bonds and allotment: built BSE bidding for NCDs (public bonds) and allotment tracking from both exchanges.",
+      "Subscriptions: built WealthSignals across the Go backend, Flutter app and partner web; a unique-event insert stops duplicate webhooks that reach several pods at once, and Temporal workflows expire old proposals.",
+      "Partner revenue: built the Django pipeline from file upload to payout records in PostgreSQL and MongoDB; event IDs, fingerprints and row locks make repeat uploads safe while still accepting corrections.",
+      "Applied AI: built a Gemini (Vertex AI) prospectus summariser that uses the costlier model only on extracts and cross-checks financials with vendor data, and portfolio insights that reject any figure not in the source data.",
+      "IPO leads: built the NSE Ltd and Jio Platforms IPO application form, where a retry never sends a second OTP.",
+      "Reliability: traced recurring crashes across all pods of the live NSE and BSE price service to a data race and fixed it with a read-write lock and a test that failed 8 of 8 runs before the fix.",
+      "Baskets and analytics: integrated a second WealthCase provider, with a job that completes stuck rebalances, and built NIFTY 500 sector money flow on ClickHouse.",
+    ],
   },
   {
     id: 2,
     title: "Backend Engineer",
     company: "Pocketful",
-    duration: "(Jun 2025 - Jan 2026)"
+    location: "Delhi",
+    duration: "Jun 2025 - Jan 2026",
+    highlights: [
+      "Payouts: reworked withdrawable-amount rules and duplicate checks for 1,000+ transactions a day, and built the endpoint that reconciles bank settlement files, including partial payouts.",
+      "Notifications: built Kafka and FCM push delivery with 99.9% reliability across 10,000+ devices.",
+      "Mutual funds: built NAV history, chart and screener APIs over PostgreSQL tables of 2M to 20M+ records.",
+      "Sessions: rolled out Redis sessions across 3 services behind a feature flag, and built QR login over WebSockets.",
+      "Watchlists: added WebSockets, Redis caching and bulk updates, making the API 40% more responsive.",
+      "Stock baskets: launched Pockets, thematic baskets with partial exits and performance tracking.",
+    ],
   },
   {
     id: 3,
     title: "Software Engineer",
-    company: "Unorg Vendor Solutions Private Ltd.",
-    duration: "(Jul 2023 - Jun 2025)"
+    company: "Unorg",
+    location: "Noida",
+    duration: "Jul 2023 - Jun 2025",
+    highlights: [
+      "APIs: built 30+ REST APIs in Django REST Framework and Go (Gin), cutting response times by 40%.",
+      "Purchase module: built vendors, purchase orders and GST bills, with async jobs on Celery and RabbitMQ, React and TypeScript screens and Zoho Books sync.",
+      "Access and mobile: built role-based permissions, and Kotlin Android screens for customer orders and deliveries.",
+    ],
   },
   {
     id: 4,
     title: "Software Engineer Trainee",
-    company: "OLX (Autos)",
-    duration: "(Jan 2023 - Jul 2023)"
+    company: "OLX Autos",
+    location: "Gurgaon",
+    duration: "Jan 2023 - Jul 2023",
+    highlights: [
+      "Built React and TypeScript interfaces and a cross-sell feature recommending vehicles through GraphQL APIs.",
+    ],
   },
 ]
