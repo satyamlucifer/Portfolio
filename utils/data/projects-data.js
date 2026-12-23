@@ -1,25 +1,25 @@
 export const projectsData = [
   {
-    id: 1,
-    name: "PaiPai",
-    tagline: "Personal finance app",
-    description:
-      "Offline-first Android and web app that turns bank SMS into double-entry ledger entries. SMS is parsed on the device for privacy, data syncs across devices with Google sign-in, and the code is covered by 211 unit and 30 browser tests.",
-    tools: ["Java", "Android", "Next.js", "PostgreSQL"],
-    role: "Designed, built and shipped solo",
-    demo: "https://getpaipai.vercel.app/",
-    code: "https://github.com/satyamlucifer/paipai",
-  },
-  {
     id: 2,
     name: "WhatToBuy",
-    tagline: "AI shopping assistant",
+    tagline: "AI product finder",
     description:
-      "Live AI product finder covering 39 product types across 5 regions. It fails over between Gemini, OpenAI and Claude, recovers truncated AI responses, and falls back to a curated catalogue if every provider is down.",
-    tools: ["Next.js", "TypeScript", "Redis", "LLM APIs"],
+      "Live AI recommendation engine for 39 product types in 5 regions. It switches from Gemini to OpenAI to Claude when a provider fails, repairs cut-off model output, and falls back to a static list if all of them are down.",
+    tools: ["Next.js", "TypeScript", "Redis"],
     role: "Designed, built and shipped solo",
     demo: "https://whattobuy.vercel.app/",
     code: "https://github.com/satyamlucifer/whattobuy",
+  },
+  {
+    id: 1,
+    name: "PaiPai",
+    tagline: "Money manager for India",
+    description:
+      "Android and web app that reads bank SMS on the device and turns them into double-entry ledger entries, with Google sign-in sync across devices. Covered by 211 unit and 30 browser tests.",
+    tools: ["Java", "Next.js", "PostgreSQL"],
+    role: "Designed, built and shipped solo",
+    demo: "https://getpaipai.vercel.app/",
+    code: "https://github.com/satyamlucifer/paipai",
   },
   {
     id: 3,

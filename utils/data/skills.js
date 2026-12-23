@@ -20,8 +20,9 @@ export const skillsData = [
 
 // The full list, shown as plain text under the strip.
 export const skillGroups = [
-  { label: "Languages & frameworks", items: "Go (Gin), Python (Django REST Framework), TypeScript (React, Next.js), Dart (Flutter), SQL, Kotlin" },
-  { label: "Backend engineering", items: "Microservices, REST APIs, WebSockets, webhooks, JWT, idempotency, distributed locks, Temporal" },
-  { label: "Databases & messaging", items: "PostgreSQL, Redis, MongoDB, ClickHouse, Typesense, Apache Kafka, RabbitMQ, Celery" },
-  { label: "Cloud, DevOps & AI", items: "AWS (S3), Docker, Argo CD, Airflow, Gemini (Vertex AI), OpenAI, Claude" },
+  { label: "Languages", items: "Go, Python, TypeScript, SQL, Dart, Kotlin" },
+  { label: "Backend", items: "Gin, Django REST Framework, microservices, REST APIs, WebSockets, concurrency, idempotency, Temporal" },
+  { label: "Data and messaging", items: "PostgreSQL, Redis, ClickHouse, MongoDB, Typesense, Apache Kafka, RabbitMQ, Celery" },
+  { label: "AI and LLMs", items: "Gemini (Vertex AI), OpenAI, Claude, document extraction, multi-provider failover, output validation" },
+  { label: "Cloud and DevOps", items: "AWS (S3), Docker, Kubernetes (Argo CD), Airflow, React, Next.js, Flutter" },
 ]

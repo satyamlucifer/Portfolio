@@ -3,7 +3,7 @@ export const personalData = {
   profile: '/profile.jpg',
   designation: "Backend Engineer",
   description:
-    "I'm a Backend Engineer with 4 years of experience building systems for stockbroking and fintech in Go and Python. At Wealthy, I work on exchange-connected trading systems where both speed and correctness matter: orders that can be retried safely, payouts that reconcile with bank and exchange records, and services that stay up under live market load. Before that, I built payouts, notifications and mutual fund APIs at Pocketful, and core commerce APIs at Unorg. I also build AI features that check their own output against source data.",
+    "I'm a Backend Engineer with 4 years of experience in Go and Python, building trading and financial systems where getting it right and getting it fast both matter. My work spans NSE and BSE integrations, order and payout reconciliation, real-time market data and event-driven services. I also ship production AI features on Gemini, OpenAI and Claude, with checks that keep every generated number tied to real data.",
   email: 'satyamrajarya@gmail.com',
   address: 'Bangalore, India',
   github: 'https://github.com/satyamlucifer',
