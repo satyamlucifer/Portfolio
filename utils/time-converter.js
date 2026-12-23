@@ -1,3 +1,5 @@
+const ago = (n, unit) => `${n} ${unit}${n === 1 ? '' : 's'} ago`;
+
 export function timeConverter(isoTime) {
   const currentTime = new Date().getTime();
   const pastTime = new Date(isoTime).getTime();
@@ -11,16 +13,16 @@ export function timeConverter(isoTime) {
   const years = Math.floor(months / 12);
 
   if (seconds < 60) {
-    return `${seconds} seconds ago`;
+    return ago(seconds, 'second');
   } else if (minutes < 60) {
-    return `${minutes} minutes ago`;
+    return ago(minutes, 'minute');
   } else if (hours < 24) {
-    return `${hours} hours ago`;
+    return ago(hours, 'hour');
   } else if (days < 30) {
-    return `${days} days ago`;
+    return ago(days, 'day');
   } else if (months < 12) {
-    return `${months} months ago`;
+    return ago(months, 'month');
   } else {
-    return `${years} years ago`;
+    return ago(years, 'year');
   }
 }
