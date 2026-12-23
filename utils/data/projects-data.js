@@ -8,7 +8,7 @@ export const projectsData = [
     tools: ["Java", "Next.js", "PostgreSQL"],
     role: "Solo builder",
     demo: "https://getpaipai.vercel.app/",
-    code: "",
+    code: "https://github.com/satyamlucifer/paipai",
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ export const projectsData = [
     tools: ["Next.js", "TypeScript", "Redis"],
     role: "Solo builder",
     demo: "https://whattobuy.vercel.app/",
-    code: "",
+    code: "https://github.com/satyamlucifer/whattobuy",
   },
   {
     id: 3,
