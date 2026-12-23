@@ -18,9 +18,18 @@ import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Satyam Kumar — Backend Software Engineer | Go, Python, Distributed Systems",
+  metadataBase: new URL("https://portfolio-seven-pink-91.vercel.app"),
+  title: "Satyam Kumar, Backend Engineer (Go, Fintech)",
   description:
-    "Portfolio of Satyam Kumar, a Backend Software Engineer with 3+ years of experience building high-scale, low-latency fintech and trading systems using Go and Python. Specializing in distributed systems, event-driven architectures, and exchange-integrated order management.",
+    "Backend engineer in Bangalore building IPO, payout and subscription systems in Go and Python.",
+  openGraph: {
+    title: "Satyam Kumar, Backend Engineer (Go, Fintech)",
+    description:
+      "Backend engineer in Bangalore building IPO, payout and subscription systems in Go and Python.",
+    url: "/",
+    type: "profile",
+    images: ["/profile.jpg"],
+  },
 };
 
 export default function RootLayout({ children }) {

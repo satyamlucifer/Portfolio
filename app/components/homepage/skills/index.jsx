@@ -1,6 +1,6 @@
 // @flow strict
 
-import { skillsData } from "@/utils/data/skills";
+import { skillGroups, skillsData } from "@/utils/data/skills";
 import { skillsImage } from "@/utils/skill-image";
 import Image from "next/image";
 import Marquee from "react-fast-marquee";
@@ -19,9 +19,9 @@ function Skills() {
       <div className="flex justify-center my-5 lg:py-8">
         <div className="flex  items-center">
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
-          <span className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
+          <h2 className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
             Skills
-          </span>
+          </h2>
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
         </div>
       </div>
@@ -64,6 +64,15 @@ function Skills() {
           ))}
         </Marquee>
       </div>
+
+      <dl className="mx-auto grid max-w-4xl gap-4 px-2 text-sm text-gray-300 sm:text-base">
+        {skillGroups.map((group) => (
+          <div key={group.label} className="grid gap-1 md:grid-cols-[12rem_1fr] md:gap-6">
+            <dt className="font-semibold text-[#16f2b3]">{group.label}</dt>
+            <dd>{group.items}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 };

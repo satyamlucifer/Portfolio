@@ -1,38 +1,35 @@
 export const projectsData = [
-    {
-        "id": 1,
-        "name": "WealthCase — Custom Portfolio Basket Engine",
-        "description": "End-to-end portfolio basket engine enabling multi-stock portfolio creation with weight allocation, automated rebalancing, and real-time performance aggregation. Powers order execution flows across 500+ equities with strict consistency guarantees.",
-        "tools": ["Go", "PostgreSQL", "Redis", "Kafka"],
-        "code": "",
-        "demo": "",
-        "role": "Backend Engineer"
-    },
-    {
-        "id": 2,
-        "name": "Real-Time Notification System",
-        "description": "Scalable event-driven notification pipeline processing live trading events and delivering push notifications across 500K+ devices with 99.9% reliability. Built with Kafka consumers, dead-letter queues, and delivery tracking.",
-        "tools": ["Go", "Apache Kafka", "Firebase Cloud Messaging", "Redis"],
-        "code": "",
-        "demo": "",
-        "role": "Backend Engineer"
-    },
-    {
-        "id": 3,
-        "name": "High-Throughput Order Placement System",
-        "description": "Exchange-integrated order management system handling 10,000+ requests per second with sub-50ms P99 latency. Includes idempotent retries, state reconciliation, and strict consistency under peak trading loads.",
-        "tools": ["Go (Gin)", "PostgreSQL", "RabbitMQ", "Redis"],
-        "code": "",
-        "demo": "",
-        "role": "Software Engineer"
-    },
-    {
-        "id": 4,
-        "name": "Global Financial Search Service",
-        "description": "Unified search service across equities, ETFs, Futures & Options, and custom baskets. Optimized with PostgreSQL GIN indexes and multi-layer Redis caching to achieve sub-100ms P95 latency.",
-        "tools": ["Go", "PostgreSQL (Full-Text Search)", "Redis"],
-        "code": "",
-        "demo": "",
-        "role": "Backend Engineer"
-    },
+  {
+    id: 1,
+    name: "PaiPai",
+    tagline: "Money manager for India",
+    description:
+      "An offline-first Android and web app that turns bank SMS into entries in a double-entry ledger. SMS are parsed on the device, Google sign-in syncs devices, and it ships with 211 unit and 30 browser tests. The web app is live and the Android app is coming to Google Play.",
+    tools: ["Java", "Next.js", "PostgreSQL"],
+    role: "Solo builder",
+    demo: "https://getpaipai.vercel.app/",
+    code: "",
+  },
+  {
+    id: 2,
+    name: "WhatToBuy",
+    tagline: "AI product finder",
+    description:
+      "A live product covering 39 product types in 5 regions. It fails over from Gemini to OpenAI to Claude, recovers cut-off AI replies, and still answers from a fixed catalogue if every provider fails.",
+    tools: ["Next.js", "TypeScript", "Redis"],
+    role: "Solo builder",
+    demo: "https://whattobuy.vercel.app/",
+    code: "",
+  },
+  {
+    id: 3,
+    name: "DSAFun",
+    tagline: "Interview practice",
+    description:
+      "Interview practice with 700+ problems grouped by pattern, and your code runs in a Judge0 sandbox.",
+    tools: ["Next.js", "tRPC", "PostgreSQL", "Judge0"],
+    role: "Solo builder",
+    demo: "https://dsafun-chi.vercel.app/",
+    code: "https://github.com/satyamlucifer/dsafun",
+  },
 ];

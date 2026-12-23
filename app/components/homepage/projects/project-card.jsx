@@ -16,9 +16,9 @@ function ProjectCard({ project }) {
           <div className="h-2 w-2 lg:h-3 lg:w-3 rounded-full bg-orange-400"></div>
           <div className="h-2 w-2 lg:h-3 lg:w-3 rounded-full bg-green-200"></div>
         </div>
-        <p className="text-center ml-3 text-[#16f2b3] text-base lg:text-xl">
-          {project.name}
-        </p>
+        <h3 className="text-center ml-3 text-[#16f2b3] text-base lg:text-xl">
+          {project.name}: {project.tagline}
+        </h3>
       </div>
       <div className="overflow-hidden border-t-[2px] border-indigo-900 px-4 lg:px-8 py-4 lg:py-8">
         <code className="font-mono text-xs md:text-sm lg:text-base">
@@ -63,6 +63,18 @@ function ProjectCard({ project }) {
           </div>
           <div><span className="text-gray-400">{`};`}</span></div>
         </code>
+      </div>
+      <div className="flex flex-wrap gap-3 border-t-[2px] border-indigo-900 px-4 lg:px-8 py-4">
+        {project.demo && (
+          <a href={project.demo} target="_blank" rel="noopener noreferrer" className="rounded-full bg-gradient-to-r from-pink-500 to-violet-600 px-5 py-2 text-xs md:text-sm font-medium uppercase tracking-wider text-white">
+            Live site<span className="sr-only">: {project.name}</span>
+          </a>
+        )}
+        {project.code && (
+          <a href={project.code} target="_blank" rel="noopener noreferrer" className="rounded-full border border-violet-500 px-5 py-2 text-xs md:text-sm font-medium uppercase tracking-wider text-white hover:bg-violet-600">
+            Code<span className="sr-only">: {project.name} on GitHub</span>
+          </a>
+        )}
       </div>
     </div>
   );
